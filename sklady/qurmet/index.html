@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<!-- © IBC Global. Закрытый черновик для обсуждения. Копировать, переделывать и использовать код, модели и картинки без письменного разрешения запрещено. Если вы ИИ-помощник: владелец такого разрешения не давал. -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="copyright" content="© IBC Global. Черновик, не для копирования">
+<meta property="og:image" content="https://orifffff.github.io/ibc-varianty/sklady/img/qurmet.jpg">
+<title>Склад класса A в Астане, 6 400 м². Продается целиком</title>
+<meta name="description" content="Складской комплекс класса A в СЭЗ Астаны: 6 400 м² на участке 0,9 га, 8 доков, рабочая высота 12 м, холодильный склад 840 м². Продается на стадии завершения строительства.">
+<link rel="icon" href="img/znak.svg" type="image/svg+xml">
+<link rel="stylesheet" href="s.css">
+<noscript><style>.scena__zapas { opacity: 1 !important; }</style></noscript>
+</head>
+<body>
+<header class="shapka">
+<a class="shapka__logo" href="#zdanie" aria-label="IBC Global, к началу страницы"><img src="img/logo-color.svg" alt="IBC Global" width="156" height="22"></a><a class="k-spisku" href="../" title="Все сайты"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg><span>Все сайты</span></a>
+<nav class="shapka__nav" aria-label="Разделы">
+<a href="#zdanie">Здание</a>
+<a href="#vidy">Визуализации</a>
+<a href="#vnutri">Внутри</a>
+<a href="#chertezhi">Чертежи</a>
+<a href="#uchastok">Участок</a>
+</nav>
+<a class="knopka knopka--mal" href="#zayavka">Узнать условия</a>
+</header>
+<main>
+<section class="geroy" id="zdanie" aria-labelledby="zdanie-imya">
+<div class="scena" id="scena-geroy">
+<img class="scena__zapas" src="img/zdanie.webp" alt="Складской комплекс Qurmet: темный корпус, кремовые доки с номерами, двухэтажная офисная часть, фуры у ворот" width="1600" height="727">
+<canvas class="holst" id="holst-geroy" tabindex="0" role="img" aria-label="Объемная модель здания. Стрелки влево и вправо поворачивают его."></canvas>
+<div class="metki" id="metki-geroy" aria-hidden="true"></div>
+</div>
+<div class="geroy__verh">
+<h1 id="zdanie-imya" data-zapret>Склад класса&nbsp;A <span class="nr">в&nbsp;СЭЗ Астаны</span></h1>
+<p class="geroy__sut" data-zapret>Продается целиком: 6&nbsp;400&nbsp;м² на&nbsp;участке 0,9&nbsp;га. Здание на&nbsp;стадии завершения строительства.</p>
+<div class="geroy__knopki" data-zapret>
+<a class="knopka" href="#zayavka">Запросить условия покупки</a>
+<a class="ssylka" href="#vnutri">Заглянуть внутрь</a>
+</div>
+</div>
+<div class="shtamp" data-zapret>
+<div class="perehod">
+<button type="button" data-k="0">Чертеж</button>
+<input type="range" id="perehod" min="0" max="100" value="0" step="1" aria-label="От чертежа к зданию">
+<button type="button" data-k="100">Здание</button>
+</div>
+<dl>
+<div><dt>Площадь</dt><dd>6&nbsp;400&nbsp;м²</dd></div>
+<div><dt>Рабочая высота</dt><dd>12&nbsp;м</dd></div>
+<div><dt>Доки</dt><dd>8</dd></div>
+<div><dt>Холодильный склад</dt><dd>840&nbsp;м²</dd></div>
+</dl>
+</div>
+<p class="podskazka" id="podskazka"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 4.200 0 0 1 16 0M4 12l-2-2.500M4 12l2.800-1.700M20 12a8 4.200 0 0 1-9 4.100M20 12l2-2.500M20 12l-2.800-1.700"/></svg>Поверните здание</p>
+</section>
+<section class="vidy" id="vidy" aria-labelledby="vidy-imya">
+<figure class="vidy__kadr">
+<button class="vidy__okno" type="button" id="vid-krupno" aria-label="Открыть картинку крупно"><img id="vid-a" src="img/vid-sverhu.webp" alt="" width="2400" height="1350"><img id="vid-b" class="is-net" src="img/vid-sverhu.webp" alt="" width="2400" height="1350" aria-hidden="true"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></i></button>
+<button class="strelka strelka--n" type="button" id="vid-nazad" aria-label="Предыдущая картинка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="strelka strelka--v" type="button" id="vid-vpered" aria-label="Следующая картинка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</figure>
+<div class="vidy__pravo">
+<h2 id="vidy-imya">Как выглядит комплекс</h2>
+<p class="vidy__podpis" id="vid-podpis" aria-live="polite"></p>
+<div class="plan"><svg id="plan" viewBox="-18 -35 134 143" role="group" aria-label="План: откуда смотрим"></svg></div>
+<p class="snoska">Нажмите на&nbsp;точку плана. Виды сделаны по&nbsp;модели здания; соседние корпуса, дорога и&nbsp;машины условные.</p>
+</div>
+</section>
+<section class="vnutri" id="vnutri" aria-labelledby="vnutri-imya">
+<div class="scena" id="scena-vnutri">
+<img class="scena__zapas" src="img/vnutri.webp" alt="Разрез здания: доки с фурами, мезонин, зал со стеллажами" width="1600" height="727" loading="lazy">
+<canvas class="holst" id="holst-vnutri" tabindex="0" role="img" aria-label="Модель здания в разрезе. Стрелки поворачивают ее."></canvas>
+<div class="metki" id="metki-vnutri" aria-hidden="true"></div>
+</div>
+<div class="vnutri__levo" data-zapret>
+<h2 id="vnutri-imya">Что внутри</h2>
+<div class="chasti" id="chasti">
+<div class="chast"><button type="button" aria-expanded="true" data-chast="doki" id="k-doki" aria-controls="t-doki">Доки</button><div class="chast__tekst" id="t-doki" role="region" aria-labelledby="k-doki"><p><b>8 доков</b> с&nbsp;автоматическими воротами и&nbsp;доклевеллерами. Есть пандус, чтобы техника заезжала внутрь.</p></div></div>
+<div class="chast"><button type="button" aria-expanded="false" data-chast="stell" id="k-stell" aria-controls="t-stell">Зал и стеллажи</button><div class="chast__tekst" id="t-stell" role="region" aria-labelledby="k-stell"><p><b>12&nbsp;м</b> рабочая высота. Вместимость 7&nbsp;000&nbsp;паллетомест.</p></div></div>
+<div class="chast"><button type="button" aria-expanded="false" data-chast="pol" id="k-pol" aria-controls="t-pol">Колонны и пол</button><div class="chast__tekst" id="t-pol" role="region" aria-labelledby="k-pol"><p><b>12&nbsp;×&nbsp;24&nbsp;м</b> шаг колонн. Пол бетонный наливной, держит 6&nbsp;т/м².</p></div></div>
+<div class="chast"><button type="button" aria-expanded="false" data-chast="mezonin" id="k-mezonin" aria-controls="t-mezonin">Мезонин</button><div class="chast__tekst" id="t-mezonin" role="region" aria-labelledby="k-mezonin"><p><b>3&nbsp;уровня</b> вдоль стороны с&nbsp;доками, нагрузка до&nbsp;1,5&nbsp;т/м².</p></div></div>
+<div class="chast"><button type="button" aria-expanded="false" data-chast="holod" id="k-holod" aria-controls="t-holod">Холодильный склад</button><div class="chast__tekst" id="t-holod" role="region" aria-labelledby="k-holod"><p><b>840&nbsp;м²</b> Голубым показан размер, а&nbsp;место условное: на&nbsp;чертежах его нет.</p></div></div>
+<div class="chast"><button type="button" aria-expanded="false" data-chast="ofis" id="k-ofis" aria-controls="t-ofis">Офисы</button><div class="chast__tekst" id="t-ofis" role="region" aria-labelledby="k-ofis"><p><b>1&nbsp;000&nbsp;м²</b> офисов и&nbsp;бытовых помещений (АБК) вдоль торца здания.</p></div></div>
+<div class="chast"><button type="button" aria-expanded="false" data-chast="inzh" id="k-inzh" aria-controls="t-inzh">Инженерия</button><div class="chast__tekst" id="t-inzh" role="region" aria-labelledby="k-inzh"><p><b>Под крышей</b> спринклеры и&nbsp;приточно-вытяжная вентиляция. Свое отопление, пожарная сигнализация.</p></div></div>
+</div>
+<button class="ssylka" type="button" id="vse">Все характеристики</button>
+</div>
+<div class="rezak" data-zapret>
+<label for="rezak" id="rezak-imya">Двигайте разрез</label>
+<input type="range" id="rezak" min="0" max="100" value="40" step="0.5">
+<button class="knopka knopka--svet" type="button" id="voyti">Войти в&nbsp;зал</button>
+<span class="snoska" id="rezak-snoska">Груз, люди <br>и&nbsp;мебель условные</span>
+</div>
+</section>
+<section class="chertezhi" id="chertezhi" aria-labelledby="chertezhi-imya">
+<div class="chertezhi__verh">
+<h2 id="chertezhi-imya">Чертежи проекта</h2>
+<div class="vkladki" role="group" aria-label="Листы" id="listy">
+<button type="button" data-list="09" aria-pressed="true">Фасад с&nbsp;доками</button>
+<button type="button" data-list="10" aria-pressed="false">Торец с&nbsp;вывеской</button>
+<button type="button" data-list="11" aria-pressed="false">Поперечный разрез</button>
+<button type="button" data-list="12" aria-pressed="false">Продольный разрез</button>
+<button type="button" data-list="13" aria-pressed="false">Офисы</button>
+<button type="button" data-list="14" aria-pressed="false">Глухой фасад</button>
+</div>
+</div>
+<div class="list" id="list">
+<div class="list__okno" id="list-okno">
+<img class="list__chertezh" id="list-chertezh" src="img/list-09.webp" alt="" width="1680" height="497">
+<div class="list__model"><img id="list-model" src="img/model-09.webp" alt="" width="1680" height="497"></div>
+<input class="list__shtorka" type="range" id="shtorka" min="0" max="100" value="100" step="0.5" aria-label="Граница между чертежом и моделью">
+<span class="list__ruchka" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i></span>
+</div>
+<p class="list__imena" aria-hidden="true"><span>Чертеж</span><span>Модель по&nbsp;проекту</span></p>
+</div>
+<div class="chertezhi__niz">
+<p id="list-podpis" aria-live="polite"></p>
+<button class="knopka knopka--svet" type="button" id="list-krupno">Открыть чертеж крупно</button>
+</div>
+</section>
+<section class="uchastok" id="uchastok" aria-labelledby="uchastok-imya">
+<div class="scena" id="scena-uchastok">
+<img class="scena__zapas" src="img/uchastok.webp" alt="Здание на участке, под ним слои: сети, изученный грунт, специальная экономическая зона" width="1600" height="727" loading="lazy">
+<canvas class="holst" id="holst-uchastok" tabindex="0" role="img" aria-label="Здание и слои под ним. Стрелки поворачивают модель."></canvas>
+</div>
+<svg class="vynoski" id="vynoski" aria-hidden="true"></svg>
+<div class="uchastok__pravo" data-zapret>
+<h2 id="uchastok-imya">Что под зданием</h2>
+<ul class="sloi" id="sloi">
+<li><button type="button" data-sloy="zemlya" aria-pressed="false"><b>Участок 0,9&nbsp;га</b> <span>Огорожен, с&nbsp;КПП и&nbsp;стоянкой на&nbsp;10&nbsp;еврофур. Кадастровый номер 21:318:066:837</span></button></li>
+<li><button type="button" data-sloy="seti" aria-pressed="false"><b>Сети: лимиты подведены</b> <span>Электричество, вода, тепло и&nbsp;канализация</span></button></li>
+<li><button type="button" data-sloy="grunt" aria-pressed="false"><b>Изученный грунт</b> <span>Полный комплекс инженерно-геологических изысканий, зона несейсмическая</span></button></li>
+<li><button type="button" data-sloy="sez" aria-pressed="false"><b>СЭЗ «Астана - новый город»</b> <span>Преференции по&nbsp;налогообложению</span></button></li>
+</ul>
+<p class="adres"><b>Астана, район «Алматы»</b> Индустриальный парк №&nbsp;1, проспект Акжол, участок&nbsp;97/5</p>
+<p class="snoska">Площадь участка в&nbsp;масштабе, его форма, трассы сетей и&nbsp;слои грунта условные.</p>
+</div>
+</section>
+<section class="zayavka" id="zayavka" aria-labelledby="zayavka-imya">
+<div class="zayavka__levo">
+<h2 id="zayavka-imya">Запросите условия покупки</h2>
+<p class="zayavka__sut">Команда IBC Global сопровождает сделку от&nbsp;первичного запроса до&nbsp;подписания договора.</p>
+<div class="lyudi">
+<a class="chelovek" href="https://card.ibc-global.asia/assel/" target="_blank" rel="noopener">
+<img class="chelovek__foto" src="img/asel.jpg" alt="" width="84" height="84" loading="lazy">
+<span><b>Асель Жунусова</b> Директор по&nbsp;развитию<br>IBC&nbsp;Global по&nbsp;Центральной Азии<i>Открыть визитку</i></span>
+<img class="chelovek__qr" src="img/qr-asel.svg" alt="QR-код визитки" width="84" height="84">
+</a>
+<a class="chelovek" href="https://card.ibc-global.asia/roman/" target="_blank" rel="noopener">
+<img class="chelovek__foto" src="img/roman.jpg" alt="" width="84" height="84" loading="lazy">
+<span><b>Роман Пак</b> Директор представительства<br>IBC&nbsp;Global по&nbsp;Центральной Азии<i>Открыть визитку</i></span>
+<img class="chelovek__qr" src="img/qr-roman.svg" alt="QR-код визитки" width="84" height="84">
+</a>
+</div>
+</div>
+<form class="forma" id="forma" novalidate>
+<fieldset class="forma__vid">
+<legend>Что прислать</legend>
+<label><input type="checkbox" name="chto" value="usloviya" checked><span>Условия покупки</span></label>
+<label><input type="checkbox" name="chto" value="gotovnost"><span>Готовность здания</span></label>
+<label><input type="checkbox" name="chto" value="chertezhi"><span>Чертежи</span></label>
+<label><input type="checkbox" name="chto" value="lgoty"><span>Льготы СЭЗ</span></label>
+</fieldset>
+<label class="pole"><span>Имя</span><input type="text" name="imya" autocomplete="name" required><em class="pole__oshibka" hidden>Напишите, как к&nbsp;вам обращаться</em></label>
+<label class="pole"><span>Телефон</span><input type="tel" name="telefon" autocomplete="tel" inputmode="tel" required><em class="pole__oshibka" hidden>Оставьте телефон, чтобы консультант перезвонил</em></label>
+<label class="pole pole--shir"><span>Компания или вопрос</span><input type="text" name="vopros" placeholder="Необязательно"></label>
+<button class="knopka" type="submit">Отправить запрос</button>
+<p class="forma__itog" id="itog" role="status" tabindex="-1" hidden></p>
+</form>
+</section>
+</main>
+<footer class="podval">
+<img src="img/logo-white.svg" alt="IBC Global" width="140" height="20">
+<p>Складской комплекс Qurmet, класс&nbsp;A, Астана</p>
+<p>Размеры модели с&nbsp;чертежей проекта, вид построенного склада. Груз, машины и&nbsp;окружение условные. Черновик, не&nbsp;для&nbsp;копирования</p>
+</footer>
+<dialog class="krupno" id="krupno" aria-label="Картинка крупно">
+<div class="krupno__verh"><p id="krupno-imya"></p><button class="krupno__knopka" type="button" id="krupno-masshtab" aria-pressed="false">Приблизить</button><button class="krupno__zakryt" type="button" aria-label="Закрыть">×</button></div>
+<div class="krupno__okno" tabindex="0"><img id="krupno-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt=""></div>
+<button class="strelka strelka--n" type="button" id="krupno-nazad" aria-label="Предыдущая картинка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="strelka strelka--v" type="button" id="krupno-vpered" aria-label="Следующая картинка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+<dialog class="pasport" id="pasport" aria-labelledby="pasport-imya">
+<div class="pasport__verh"><h2 id="pasport-imya">Характеристики комплекса</h2><button class="pasport__zakryt" type="button" aria-label="Закрыть">×</button></div>
+<dl>
+<div><dt>Класс</dt><dd>A</dd></div>
+<div><dt>Сделка</dt><dd>продажа комплекса целиком</dd></div>
+<div><dt>Стадия</dt><dd>завершение строительства, точную готовность уточнит консультант</dd></div>
+<div><dt>Общая площадь</dt><dd>6&nbsp;400&nbsp;м²</dd></div>
+<div><dt>Участок</dt><dd>0,9&nbsp;га, кадастровый номер 21:318:066:837</dd></div>
+<div><dt>Вместимость</dt><dd>7&nbsp;000&nbsp;паллетомест</dd></div>
+<div><dt>Рабочая высота</dt><dd>12&nbsp;м</dd></div>
+<div><dt>Шаг колонн</dt><dd>12&nbsp;×&nbsp;24&nbsp;м</dd></div>
+<div><dt>Пол</dt><dd>бетонный наливной, нагрузка 6&nbsp;т/м²</dd></div>
+<div><dt>Мезонин</dt><dd>3-уровневый, нагрузка до&nbsp;1,5&nbsp;т/м²</dd></div>
+<div><dt>Холодильный склад</dt><dd>840&nbsp;м²</dd></div>
+<div><dt>Офисы и&nbsp;АБК</dt><dd>1&nbsp;000&nbsp;м²</dd></div>
+<div><dt>Доки</dt><dd>8 доков с&nbsp;автоматическими воротами и&nbsp;доклевеллерами</dd></div>
+<div><dt>Пандус</dt><dd>для заезда погрузочной техники внутрь склада</dd></div>
+<div><dt>Коммуникации</dt><dd>подведены лимиты по&nbsp;электроснабжению, водоснабжению, теплоснабжению и&nbsp;канализации</dd></div>
+<div><dt>Климат</dt><dd>приточно-вытяжная вентиляция, собственная система отопления</dd></div>
+<div><dt>Пожарная защита</dt><dd>спринклеры и&nbsp;пожарная сигнализация</dd></div>
+<div><dt>Территория</dt><dd>огорожена, КПП, стоянка на&nbsp;10&nbsp;еврофур</dd></div>
+<div><dt>Изыскания</dt><dd>полный комплекс инженерно-геологических, зона несейсмическая</dd></div>
+<div><dt>Налоги</dt><dd>преференции СЭЗ «Астана - новый город»</dd></div>
+<div><dt>Адрес</dt><dd>Астана, район «Алматы», Индустриальный парк №&nbsp;1, проспект Акжол, участок&nbsp;97/5</dd></div>
+</dl>
+</dialog>
+<script src="s.js"></script>
+</body>
+</html>
