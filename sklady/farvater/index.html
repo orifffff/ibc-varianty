@@ -10,7 +10,7 @@
 <title>Склад класса A в Костанае, 26 331 м². Свой железнодорожный тупик</title>
 <meta name="description" content="Сухой складской комплекс класса A в Костанае: 26 331 м², свой железнодорожный тупик 317 м, 32 дока, 3 км до трассы М-36. Аренда от 1 474 м², BTS или покупка.">
 <link rel="icon" href="img/znak.svg" type="image/svg+xml">
-<link rel="stylesheet" href="s.css?3">
+<link rel="stylesheet" href="s.css?4">
 </head>
 <body>
 <header class="shapka">
@@ -69,6 +69,7 @@
 <canvas id="zal-holst" aria-hidden="true"></canvas>
 <svg class="zal__linii" id="zal-linii" aria-hidden="true"></svg>
 <div id="zal-metki" aria-hidden="true"></div>
+<p class="zal__podskazka" id="zal-podskazka" aria-hidden="true">Потяните зал, чтобы осмотреться</p>
 </div>
 <div class="zal__niz">
 <div class="zal__tekst">
@@ -76,8 +77,10 @@
 <p data-tekst="zal" aria-live="polite">Между колоннами 24&nbsp;и&nbsp;12&nbsp;м, над головой 12&nbsp;м рабочей высоты, пол держит 6&nbsp;т/м².</p>
 </div>
 <div class="zal__hod">
-<button class="knopka knopka--krug" type="button" id="nazad" aria-label="Назад на 12 метров" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+<button class="knopka knopka--krug" type="button" id="nalevo" aria-label="Повернуть налево"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20v-7a4 4 0 0 0-4-4H5M10 4L5 9l5 5"/></svg></button>
+<button class="knopka knopka--krug" type="button" id="nazad" aria-label="Шаг назад" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
 <button class="knopka" type="button" id="vpered"><span data-tekst="vpered">Вперед на&nbsp;12&nbsp;м</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<button class="knopka knopka--krug" type="button" id="napravo" aria-label="Повернуть направо"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7a4 4 0 0 1 4-4h10M14 4l5 5-5 5"/></svg></button>
 </div>
 <div class="vybor" role="group" aria-label="Что стоит в зале">
 <button type="button" data-zal="pusto" aria-pressed="true">Пустой зал</button>
@@ -236,6 +239,6 @@
 <div><dt>Дорога</dt><dd>3&nbsp;км до&nbsp;выезда на&nbsp;М-36, 4,5&nbsp;км до&nbsp;городской администрации</dd></div>
 </dl>
 </dialog>
-<script src="s.js?3"></script>
+<script src="s.js?4"></script>
 </body>
 </html>
